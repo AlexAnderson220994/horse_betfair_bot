@@ -1,0 +1,17 @@
+# secrets - never commit these
+.env
+certs/*
+!certs/README.md
+
+# everything the bot downloads or writes while running (results, cards, predictions, bot state, logs)
+data/
+
+# python / editor / OS
+__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+deploy.conf
