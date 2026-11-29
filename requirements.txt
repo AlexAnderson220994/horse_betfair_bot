@@ -1,0 +1,5 @@
+numpy>=1.26,<2
+pandas>=2.1,<2.3
+requests>=2.31
+rich>=13
+betfairlightweight>=2.20
